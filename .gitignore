@@ -1,1 +1,22 @@
-(empty)
+```
+# Compiled and build artifacts
+*.pp~
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
