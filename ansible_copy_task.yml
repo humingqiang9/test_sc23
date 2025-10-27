@@ -1,0 +1,20 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  connection: local
+  gather_facts: yes
+  tasks:
+    - name: Generate random filename
+      set_fact:
+        random_filename: "/tmp/copy_{{ 100000000000 | random }}_{{ ansible_date_time.epoch }}.txt"
+
+    - name: Copy source file with random name
+      copy:
+        src: /workspace/source_file.txt
+        dest: "{{ random_filename }}"
+        mode: '0644'
+      register: copy_result
+
+    - name: Display the random filename used
+      debug:
+        msg: "File copied to: {{ random_filename }}"
