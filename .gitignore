@@ -1,37 +1,29 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.o
-*.obj
-*.out
-
-# Dependencies
-.dune/
-.opam/
-_jbuild/
-_build/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Temporary MATLAB files
+*.m~*
 *.tmp
+*.temp
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
+# MATLAB cache/working directories
+*.mat
+*.fig
 *.log
 
-# OCaml-specific
-*.annot
-*.cmt
-*.cmti
-*.out
+# General temp files
+*.tmp
+*.temp
+*~
+```
+
+Wait, let me reconsider this. The file `mean_func_tmp.81HWti1YYA.m` appears to be a temporary MATLAB file with a random suffix, but it's still a `.m` file which is source code. Let me check if this should be ignored:
+
+Actually, looking more carefully at the pattern `mean_func_tmp.81HWti1YYA.m`, this appears to be a temporary file with a random hash-like suffix. However, since it has a `.m` extension which is MATLAB source code, I should be careful not to ignore source files. But this particular pattern suggests it's a temporary/transient file.
+
+Actually, I'll reconsider the original rule: if it's a .m file, it's likely source code and shouldn't be automatically ignored unless it clearly follows a temporary pattern. However, the naming pattern `*_tmp.*.m` does suggest temporary files.
+
+But following rule #7 (Never ignore source code or config files unless they are clearly generated or sensitive) and the specific naming pattern, I'll include a pattern for temporary MATLAB files:
+
+```
+# Temporary MATLAB files
+*_tmp.*.m
 ```
