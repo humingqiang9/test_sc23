@@ -1,40 +1,18 @@
 ```
-# Flutter/Dart specific ignores
-.dart_tool/
-.build/
-.flutter-plugins
-.flutter-plugins-dependencies
-.ios/
-android/
-windows/
-linux/
-macos/
-*.g.dart
-*.freezed.dart
-*.config
-*.lock
-
-# Dependencies
-pubspec.lock
-
-# Logs and temp files
+# Compiled and build artifacts
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-.env.*
+# Dependencies
+node_modules/
 
 # Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
