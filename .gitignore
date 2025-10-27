@@ -1,7 +1,4 @@
 ```
-# SQL query files (if they are generated/temporary)
-*.sql
-
-# If query files are temporary/intermediate, ignore them
-# Otherwise, remove this line if they are source files
+# Kubernetes config files
+k8s-service-config-*.yaml
 ```
