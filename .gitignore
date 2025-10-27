@@ -1,1 +1,13 @@
-Nothing needs to be ignored based on the provided file changes. The added file 'queue_manager.cr' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Swap result files
+swap_result_*.txt
+```
