@@ -1,4 +1,35 @@
 ```
-# SQL dump files
-*.sql
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
