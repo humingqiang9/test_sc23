@@ -1,1 +1,40 @@
-Nothing needs to be added to .gitignore for this change list. The file `word_freq.pl` is a Perl source file and should not be ignored.
+```
+# Flutter/Dart specific ignores
+.dart_tool/
+.build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.ios/
+android/
+windows/
+linux/
+macos/
+*.g.dart
+*.freezed.dart
+*.config
+*.lock
+
+# Dependencies
+pubspec.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
