@@ -1,3 +1,11 @@
 ```
-*.xml
+# Temporary files
+*.tmp
+temp_*.txt
+
+# PHP specific
+*.php~
+
+# Logs
+*.log
 ```
