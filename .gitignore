@@ -1,34 +1,12 @@
 ```
-# R-specific ignores
-*.rds
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile.swp
-
 # Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-*.out
-
-# Dependencies
-.Rpackages/
-library/
-# If using packrat
-packrat/lib-R/
-packrat/lib-ext/
-packrat/src/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
 # Editors
-.Rproj.user/
 .vscode/
 .idea/
 
