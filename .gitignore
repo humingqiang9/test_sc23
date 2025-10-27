@@ -1,3 +1,7 @@
-(book_5678.json is a data file, not a build artifact, dependency, or temp file - it should not be added to .gitignore)
+```
+# SQL query files (if they are generated/temporary)
+*.sql
 
-(empty - output nothing)
+# If query files are temporary/intermediate, ignore them
+# Otherwise, remove this line if they are source files
+```
