@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Dart source file (.dart) which should not be ignored.
+Nothing should be ignored in this case, as the added files are PHP source files which are legitimate code files that should be tracked in version control.
