@@ -1,11 +1,3 @@
-```
-# Temporary files
-*.tmp
-temp_*.txt
+(book_5678.json is a data file, not a build artifact, dependency, or temp file - it should not be added to .gitignore)
 
-# PHP specific
-*.php~
-
-# Logs
-*.log
-```
+(empty - output nothing)
