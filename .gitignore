@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'y4kq47no3c.py' is a source code file that should be tracked in version control.
+```
+# SQL dump files
+*.sql
+```
