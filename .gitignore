@@ -1,11 +1,1 @@
-```
-# Temporary files
-*.tmp
-temp_*.txt
-
-# PHP specific
-*.php~
-
-# Logs
-*.log
-```
+Nothing to ignore - the added file is a Python source file which should be tracked in version control.
