@@ -1,16 +1,28 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.nimble
+*.nims
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.nimble/
+nimcache/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
