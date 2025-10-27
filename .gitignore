@@ -1,11 +1,4 @@
 ```
-# Temporary files
-*.tmp
-temp_*.txt
-
-# PHP specific
-*.php~
-
-# Logs
-*.log
+# JSON data files
+*.json
 ```
