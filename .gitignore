@@ -1,34 +1,33 @@
 ```
-# R-specific ignores
-*.rds
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile.swp
-
 # Compiled and build artifacts
 *.o
 *.obj
-*.so
-*.dll
-*.exe
 *.out
+*.asm
 
 # Dependencies
-.Rpackages/
-library/
-# If using packrat
-packrat/lib-R/
-packrat/lib-ext/
-packrat/src/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
-.Rproj.user/
 .vscode/
 .idea/
 
