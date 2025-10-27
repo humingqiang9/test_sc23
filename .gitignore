@@ -1,79 +1,31 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.info
+.coverage/
+.julia/
+docs/build/
+build/
+dist/
+*.so
+*.dylib
+*.dll
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.so
-*.dll
-*.a
-*.lib
+deps/
+test/
+docs/make.jl
 
-# Logs and temp files
+# General ignores
+.DS_Store
+Thumbs.db
 *.log
 *.tmp
 *.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Build directories
-build/
-dist/
-target/
-*.class
-*.pyc
-*.pyo
-*.pyd
-__pycache__/
-*.so
-*.dll
-*.a
-*.lib
-*.o
-*.obj
-*.out
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
+.env
+.env.local
+*.env.*
 ```
