@@ -1,43 +1,55 @@
 ```
-# Vue.js/JavaScript build artifacts and dependencies
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform/
+.terraform.lock.hcl
+
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
 node_modules/
-dist/
-build/
-.nuxt/
-.next/
-.vuepress/dist/
-
-# Editor and IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Environment files
+venv/
+.venv/
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
-# Coverage and test files
-coverage/
-htmlcov/
-.coverage
-.nyc_output/
-.jest/
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Python artifacts (if present in Vue project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
 
 # Compressed files
 *.zip
@@ -49,4 +61,17 @@ __pycache__/
 *.7z
 *.rar
 *.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
