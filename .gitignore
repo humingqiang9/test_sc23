@@ -1,2 +1,4 @@
-*.sh
-list_*.sh
+```
+# PowerShell session files
+*.ps1
+```
