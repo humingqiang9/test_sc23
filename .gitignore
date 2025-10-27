@@ -1,27 +1,10 @@
 ```
-# Julia specific
-*.ji
-*.jl.cov
-*.jl.mem
-.julia/
-
-# Dependencies
-.julia/
-deps/build.log
-
 # Compiled and build artifacts
-*.so
-*.dylib
-*.dll
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.log
 
 # Editors
 .vscode/
@@ -29,17 +12,8 @@ deps/build.log
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
+# Environment
+.env
+.env.local
+*.env.*
 ```
