@@ -1,31 +1,52 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.info
-.coverage/
-.julia/
-docs/build/
-build/
+```
+# Vue.js/JavaScript build artifacts and dependencies
+node_modules/
 dist/
-*.so
-*.dylib
-*.dll
+build/
+.nuxt/
+.next/
+.vuepress/dist/
 
-# Dependencies
-deps/
-test/
-docs/make.jl
-
-# General ignores
-.DS_Store
-Thumbs.db
-*.log
-*.tmp
-*.swp
+# Editor and IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
+
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Logs
+*.log
+
+# Coverage and test files
+coverage/
+htmlcov/
+.coverage
+.nyc_output/
+.jest/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python artifacts (if present in Vue project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
 ```
