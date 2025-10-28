@@ -1,57 +1,13 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
-*.xlam
-*.xla
-
-# Python files
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.temp
-*.bak
-*.backup
+tmp.*
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Build artifacts
-dist/
-build/
-*.exe
-*.dll
-*.so
-*.dylib
-*.class
-*.jar
-target/
-node_modules/
-.venv/
-venv/
-.env.bak
 ```
