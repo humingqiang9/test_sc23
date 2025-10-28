@@ -1,29 +1,41 @@
 ```
-# Temporary files
-*.tmp
+# Compiled and build artifacts
+*.phpc
+*.o
+*.obj
+*.out
+dist/
+build/
+target/
 
-# Configuration files that might contain sensitive data
+# Dependencies
+vendor/
+node_modules/
+__pycache__/
+.venv/
+venv/
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Backup files
-*~
-*.bak
-*.backup
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
