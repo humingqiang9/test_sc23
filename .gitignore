@@ -1,5 +1,18 @@
-```yaml
-# YAML files for Kubernetes deployments
-*.yaml
-*.yml
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.swp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
