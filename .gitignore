@@ -1,57 +1,46 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+```gitignore
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
 *.o
-*.obj
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-*.egg-info/
-dist/
-build/
 *.so
-*.dylib
 *.dll
 
-# Logs and temp files
-*.log
+# Images (not ignoring since scatter_plot_9982.png is part of changes)
+# PNG files are source/asset files, not build artifacts
+
+# Temporary files
 *.tmp
 *.swp
-*.swo
+*~
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-__pycache__/
-.Python
-*.pyo
-*.pyd
-*.egg-info/
-*.egg
-.pytest_cache/
-.mypy_cache/
-.tox/
-
-# System files
 .DS_Store
 Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.Pytest_cache/
+.mypy_cache/
 ```
