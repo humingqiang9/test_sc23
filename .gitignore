@@ -1,7 +1,5 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
+# Generated from file changes
+*.thrift~
+*.thrift.bak
 ```
