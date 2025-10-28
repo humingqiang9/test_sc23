@@ -1,31 +1,19 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Executables
+find_max
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Temporary result files
+*.txt
+!*.txt  # Keep this line only if you want to track .txt files in general but ignore specific patterns
+result_*.txt
+```
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+Wait, let me reconsider. The `result_XQMWNQrXEr.txt` appears to be a temporary/output file that should be ignored, but regular `.txt` files might be source files. Let me fix this:
 
-# Environment
-.env
-.env.local
-*.env.*
+```
+# Executables
+find_max
 
-# Editors
-.vscode/
-.idea/
-
-# Distribution and build directories
-dist/
-build/
-target/
+# Temporary result files
+result_*.txt
 ```
