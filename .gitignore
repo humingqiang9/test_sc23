@@ -1,2 +1,24 @@
-*.sh
-list_*.sh
+```
+# Docker-related
+*.dockerfile
+Dockerfile.*
+
+# Temporary and build files
+*.tmp
+*.log
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
