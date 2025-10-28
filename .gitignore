@@ -1,6 +1,24 @@
 ```
 # Compiled and build artifacts
-*.adb
-*.ali
-parallel_tasks
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+target/
+.libs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
