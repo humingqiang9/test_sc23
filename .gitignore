@@ -1,38 +1,15 @@
 ```
 # Compiled and build artifacts
-*.rds
-*.RData
-*.o
-*.so
-*.dll
-*.exe
-*.out
-
-# Dependencies
-.Rprofile
-.Rproj.user/
-.Rhistory
-
+*.css.map
+*.min.css
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-
+*.log
 # Environment
-.Renviron
 .env
 .env.local
 .env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# R-specific
-.Rproj.user/
-.Rhistory
-.RData
-.rds
 ```
