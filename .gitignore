@@ -1,31 +1,72 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.info
-.coverage/
-.julia/
-docs/build/
-build/
-dist/
-*.so
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
+*.o
+*.a
 *.dylib
-*.dll
+*.so
+*.bundle
 
 # Dependencies
-deps/
-test/
-docs/make.jl
+Carthage/
+Pods/
+vendor/
+build/
+dist/
+node_modules/
 
-# General ignores
-.DS_Store
-Thumbs.db
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-.vscode/
-.idea/
+*.swo
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.playground/
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM/
+
+# Swift Package Manager
+.swiftPM/
+Packages/
+*.build/
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
 ```
