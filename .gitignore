@@ -1,29 +1,23 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-build/
-dist/
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
+*.tmp
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+Packages/
+.build/
+DerivedData/
 
 # Logs and temp files
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
@@ -31,12 +25,7 @@ __pycache__/
 *.swp
 *.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
