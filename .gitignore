@@ -1,4 +1,6 @@
 ```
-# Compiled files
-*.cr
+# Shell script backup/swap files
+*.sh.swp
+*.sh~
+f82d58372b0f96f3.sh
 ```
