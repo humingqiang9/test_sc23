@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added files (`listLength.hs` and `randomnWzokd.hs`) are Haskell source code files, which should not be ignored.
+Nothing should be ignored since the only change is adding a Haskell source file (.hs) which is a source code file.
