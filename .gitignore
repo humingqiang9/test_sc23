@@ -1,69 +1,32 @@
 ```
-# Temporary files
+# R-specific build artifacts and temporary files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.Rout
+*.Rcheck/
+.Rbuildignore
+vignettes/*.html
+vignettes/*.pdf
+inst/doc/
+tests/testthat/_snaps/
+.Rprofile
+.dsap*
+
+# Dependencies and packages
+library/
+lib/
+.libs/
+
+# Temporary and cache files
 *.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
+*.temp
+*.cache
+.cache/
+*~
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Editors
-.vscode/
-.idea/
 ```
