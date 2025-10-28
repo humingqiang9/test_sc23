@@ -1,6 +1,22 @@
 ```
-# Compiled and build artifacts
-*.adb
-*.ali
-parallel_tasks
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
