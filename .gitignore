@@ -1,4 +1,4 @@
-```
-# XML files
-*.xml
+```bash
+# Temporary memory check scripts
+memory_check_*.sh
 ```
