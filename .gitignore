@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file '06wvi24p8o.py' is a source code file that should be tracked in version control.
