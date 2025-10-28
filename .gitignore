@@ -1,15 +1,1 @@
-```
-# LaTeX auxiliary files
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-```
+Nothing should be ignored based on the provided file changes. The added file `MoveForward_1qVVg7FR.cs` appears to be a C# source code file, which should not be ignored.
