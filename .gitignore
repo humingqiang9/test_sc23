@@ -4,21 +4,54 @@
 __pycache__/
 *.o
 *.obj
-dist/
-build/
+*.out
+
 # Dependencies
 .venv/
 venv/
 node_modules/
+*.egg-info/
+dist/
+build/
+*.so
+*.dylib
+*.dll
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
 # Environment
 .env
 .env.local
 .env.*
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+__pycache__/
+.Python
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
