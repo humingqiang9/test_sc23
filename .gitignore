@@ -1,1 +1,13 @@
-(empty)
+```
+# Zig compiler and related artifacts
+zig-linux-x86_64-0.13.0/
+zig.tar
+zigup.tar.gz
+
+# Temporary and data files
+*.tmp
+*.log
+
+# Generated point data
+point_data_*.txt
+```
