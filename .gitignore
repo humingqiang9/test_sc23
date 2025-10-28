@@ -1,13 +1,7 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Swap result files
-swap_result_*.txt
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
