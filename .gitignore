@@ -1,15 +1,1 @@
-```
-# LaTeX auxiliary files
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-```
+Nothing needs to be ignored in this case. The added file `t1n6crwv8b.py` is a Python source file, which should be tracked in version control. There are no build artifacts, dependency directories, or temporary files in the changes that would warrant adding to .gitignore.
