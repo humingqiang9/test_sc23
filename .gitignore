@@ -1,1 +1,22 @@
-Nothing needs to be added to .gitignore for this change list. The file `even_check.pl` appears to be a Perl source code file, which should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pp
+
+# Dependencies
+julia-*/
+zig*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
