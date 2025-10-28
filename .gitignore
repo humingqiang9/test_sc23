@@ -1,1 +1,10 @@
-(empty)
+```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Perl-specific
+*.pl~
+*.plx~
+```
