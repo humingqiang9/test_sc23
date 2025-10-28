@@ -1,4 +1,4 @@
 ```
-# PowerShell session files
-*.ps1
+# Compiled files
+*.cr
 ```
