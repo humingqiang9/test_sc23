@@ -1,15 +1,18 @@
 ```
-# Compiled and build artifacts
-*.class
-*.groovy.class
+# Zig build artifacts
+zig-cache/
+*.zig-cache
+*.o
+*.obj
+*.out
 
 # Dependencies
-.gradle/
-build/
+zig-*/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Editors
 .vscode/
