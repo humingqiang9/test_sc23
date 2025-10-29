@@ -1,1 +1,25 @@
-Nothing to output - the change list contains only a single Python source file (.py) which should not be ignored.
+```
+# Compiled and build artifacts
+*.vcd
+*.log
+*.tmp
+*.out
+*.o
+*.obj
+
+# Dependencies
+build/
+dist/
+target/
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+```
