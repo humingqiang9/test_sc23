@@ -1,12 +1,26 @@
 ```
 # Compiled and build artifacts
-*.ex~
+*.beam
+*.o
+*.obj
 
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
+# Erlang-specific
+.eunit/
+.rebar3/
+_*
+ebin/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
