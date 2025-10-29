@@ -1,39 +1,39 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
 *.so
-*.a
+*.dll
+*.dylib
+*.tar
+*.tar.gz
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
+# Build artifacts
 build/
-target/
-.gradle/
+dist/
+lib/
+deps/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Package manager
+.julia/
+.JuliaFormatter.toml.bak
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
 
 # System files
 .DS_Store
@@ -41,30 +41,5 @@ Thumbs.db
 
 # Coverage
 coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.cov
 ```
