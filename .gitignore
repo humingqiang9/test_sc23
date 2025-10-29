@@ -1,29 +1,75 @@
 ```
-# Temporary MATLAB files
-*.m~*
-*.tmp
-*.temp
+# Machine learning model files
+*.ml
 
-# MATLAB cache/working directories
-*.mat
-*.fig
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
 *.log
-
-# General temp files
 *.tmp
-*.temp
-*~
-```
+*.swp
+*.swo
 
-Wait, let me reconsider this. The file `mean_func_tmp.81HWti1YYA.m` appears to be a temporary MATLAB file with a random suffix, but it's still a `.m` file which is source code. Let me check if this should be ignored:
+# Environment
+.env
+.env.local
+*.env.*
 
-Actually, looking more carefully at the pattern `mean_func_tmp.81HWti1YYA.m`, this appears to be a temporary file with a random hash-like suffix. However, since it has a `.m` extension which is MATLAB source code, I should be careful not to ignore source files. But this particular pattern suggests it's a temporary/transient file.
+# Editors
+.vscode/
+.idea/
 
-Actually, I'll reconsider the original rule: if it's a .m file, it's likely source code and shouldn't be automatically ignored unless it clearly follows a temporary pattern. However, the naming pattern `*_tmp.*.m` does suggest temporary files.
+# System files
+.DS_Store
+Thumbs.db
 
-But following rule #7 (Never ignore source code or config files unless they are clearly generated or sensitive) and the specific naming pattern, I'll include a pattern for temporary MATLAB files:
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-```
-# Temporary MATLAB files
-*_tmp.*.m
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
