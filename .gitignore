@@ -1,25 +1,50 @@
 ```
-# User data files
-user_data_*.txt
+# Dependencies
+node_modules/
 
-# Rust build artifacts
-target/
-Cargo.lock
+# Build artifacts
+node_modules/@openzeppelin/contracts/build/
 
-# Logs and temp files
-*.log
-*.tmp
+# Package lock file
+package-lock.json
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# IDE files
 .vscode/
 .idea/
 
-# OS generated files
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# OS files
 .DS_Store
 Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
