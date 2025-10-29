@@ -1,15 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# VBA files
+*.vba
 
-# Logs and temp files
-*.log
+# Backup and temporary VBA files
+*.bak
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+*~
 ```
