@@ -1,4 +1,1 @@
-```
-# PowerShell session files
-*.ps1
-```
+Nothing should be ignored based on the provided file changes. The added file `mysql_select_9d961d4a.py` is a Python source file, which should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
