@@ -1,4 +1,27 @@
 ```
-# PowerShell session files
-*.ps1
+# PHP-related compiled files
+*.php~
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
 ```
