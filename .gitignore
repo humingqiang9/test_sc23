@@ -1,4 +1,9 @@
 ```
-# Compiled and build artifacts
-*.ml
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Test files (if they follow pattern)
+*.pytest_cache/
+.pytest_cache/
 ```
