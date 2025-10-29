@@ -1,13 +1,24 @@
 ```
 # Compiled and build artifacts
+*.beam
 *.o
 *.obj
-*.out
+
+# Dependencies
+ebin/
+deps/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
-# Swap result files
-swap_result_*.txt
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
