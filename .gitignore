@@ -1,31 +1,4 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.info
-.coverage/
-.julia/
-docs/build/
-build/
-dist/
-*.so
-*.dylib
-*.dll
-
-# Dependencies
-deps/
-test/
-docs/make.jl
-
-# General ignores
-.DS_Store
-Thumbs.db
-*.log
-*.tmp
-*.swp
-.vscode/
-.idea/
-.env
-.env.local
-*.env.*
+```
+# Configuration files
+*.toml
 ```
