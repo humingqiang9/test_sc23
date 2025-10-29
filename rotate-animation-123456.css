@@ -1,0 +1,27 @@
+/* 旋转动画CSS代码 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 使用旋转动画的类 */
+.rotate-element {
+  animation: rotate 2s linear infinite;
+}
+
+/* 可选：为旋转元素添加一些样式 */
+.rotate-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border-radius: 10px;
+}
