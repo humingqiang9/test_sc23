@@ -1,16 +1,4 @@
 ```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+__pycache__/
+*.pyc
 ```
