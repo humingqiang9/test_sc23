@@ -1,12 +1,14 @@
 ```
 # Compiled and build artifacts
+*.ji
 *.o
 *.obj
 *.out
 
 # Dependencies
 .julia/
-.zig-cache/
+*.jl.cov
+*.jl.mem
 
 # Logs and temp files
 *.log
@@ -14,11 +16,5 @@
 *.swp
 
 # Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+.julia/config/
 ```
