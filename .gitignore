@@ -1,4 +1,4 @@
 ```
-# Configuration files
-config_*.txt
+# Compiled and build artifacts
+*.cr
 ```
