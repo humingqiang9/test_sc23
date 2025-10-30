@@ -1,18 +1,1 @@
-```
-# VBA/Office files
-*.tmp
-*.log
-
-# Editor/IDE files
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+(book_data_7b3a9c2d.json is a data file, not a build artifact, dependency, or temporary file - it appears to be source data that should be tracked)
