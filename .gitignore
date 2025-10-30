@@ -1,46 +1,4 @@
-```gitignore
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-*.o
-*.so
-*.dll
-
-# Images (not ignoring since scatter_plot_9982.png is part of changes)
-# PNG files are source/asset files, not build artifacts
-
-# Temporary files
-*.tmp
-*.swp
-*~
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-.Pytest_cache/
-.mypy_cache/
+```
+# No build artifacts, dependencies, or temp files detected in changes
+# Only README_12345.md was added, which is a source/config file
 ```
