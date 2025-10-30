@@ -1,31 +1,19 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
-*.tmp
-
+*.o
+*.obj
+*.out
 # Dependencies
-Packages/
-.build/
-DerivedData/
-
+vendor/
 # Logs and temp files
 *.log
-
+*.tmp
+*.swp
 # Environment
 .env
 .env.local
-.env.*
-
+*.env.*
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
