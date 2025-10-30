@@ -1,32 +1,29 @@
 ```
-# R-specific build artifacts and temporary files
-.Rhistory
-.RData
-.Rproj.user/
-*.Rproj
-*.Rout
-*.Rcheck/
-.Rbuildignore
-vignettes/*.html
-vignettes/*.pdf
-inst/doc/
-tests/testthat/_snaps/
-.Rprofile
-.dsap*
+# Elixir specific
+*.beam
+*.ez
+ebin/
+_build/
+deps/
+*.lock
 
-# Dependencies and packages
-library/
-lib/
-.libs/
+# Environment
+.env
+.env.local
+.env.*
 
-# Temporary and cache files
+# Logs
+*.log
+
+# Temporary files
 *.tmp
-*.temp
-*.cache
-.cache/
-*~
+*.swp
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Editors
+.vscode/
+.idea/
 ```
