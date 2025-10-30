@@ -1,0 +1,22 @@
+# Arquivo de configuração gerado automaticamente
+# Criado em <%= Time.now %>
+
+<% if @environment == 'production' %>
+server_name = <%= @server_name %>
+port = <%= @port %>
+debug = false
+<% else %>
+server_name = <%= @server_name %>
+port = <%= @port %>
+debug = true
+<% end %>
+
+# Configurações de banco de dados
+database_host = <%= @db_host %>
+database_port = <%= @db_port %>
+database_name = <%= @db_name %>
+
+# Parâmetros adicionais
+<% @additional_params.each do |key, value| %>
+<%= key %> = <%= value %>
+<% end %>
