@@ -1,4 +1,9 @@
 ```
-# GraphQL
-*.graphql
+# Temporary files
+*.tmp
+*.bak
+tmp.*.bak
+
+# Shell script backup
+backup_script.sh
 ```
