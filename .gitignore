@@ -1,45 +1,5 @@
-```
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.so
-*.dll
-*.dylib
-*.tar
-*.tar.gz
+(postgres_connect_abc123.py is a source file, so no .gitignore rules needed)
 
-# Build artifacts
-build/
-dist/
-lib/
-deps/
+```python
 
-# Package manager
-.julia/
-.JuliaFormatter.toml.bak
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-*.cov
 ```
