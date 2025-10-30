@@ -1,14 +1,16 @@
 ```
-# Assembly/build artifacts
-*.asm
-*.o
-*.obj
-*.out
-
+# Dart tooling
+.dart_tool/
+# Dependencies
+.dart_tool/package_config.json
 # Logs and temp files
 *.log
 *.tmp
-
+*.swp
+# Environment
+.env
+.env.local
+.env.*
 # Editors
 .vscode/
 .idea/
