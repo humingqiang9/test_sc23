@@ -1,0 +1,4 @@
+Este es el primer renglón del archivo de entrada.
+Este es el segundo renglón del archivo de entrada.
+Aquí hay un tercer renglón con más información.
+Y este es el último renglón del archivo de entrada.
