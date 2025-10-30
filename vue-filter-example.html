@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filtro de Lista Vue com Salvamento</title>
+  <!-- Carregar Vue 3 -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+  <div id="app">
+    <h1>Filtrar e Salvar Lista</h1>
+    
+    <div>
+      <label for="categoryFilter">Filtrar por categoria:</label>
+      <select id="categoryFilter" v-model="filterCategory">
+        <option value="">Todas as categorias</option>
+        <option value="eletrônicos">Eletrônicos</option>
+        <option value="vestuário">Vestuário</option>
+        <option value="livros">Livros</option>
+      </select>
+    </div>
+    
+    <h2>Itens filtrados:</h2>
+    <ul>
+      <li v-for="item in filteredItems" :key="item.id">
+        {{ item.name }} - {{ item.category }} - R$ {{ item.price }}
+      </li>
+    </ul>
+    
+    <p>Total de itens filtrados: {{ filteredItems.length }}</p>
+    
+    <button @click="saveFilteredItems">Salvar Lista Filtrada</button>
+  </div>
+
+  <script>
+    const { createApp, computed } = Vue;
+
+    const app = createApp({
+      data() {
+        return {
+          // Lista de exemplo
+          items: [
+            { id: 1, name: 'Produto A', category: 'eletrônicos', price: 100 },
+            { id: 2, name: 'Produto B', category: 'vestuário', price: 50 },
+            { id: 3, name: 'Produto C', category: 'eletrônicos', price: 200 },
+            { id: 4, name: 'Produto D', category: 'livros', price: 30 },
+            { id: 5, name: 'Produto E', category: 'vestuário', price: 80 },
+            { id: 6, name: 'Produto F', category: 'eletrônicos', price: 150 },
+            { id: 7, name: 'Produto G', category: 'livros', price: 45 }
+          ],
+          // Critério de filtro
+          filterCategory: 'eletrônicos'
+        }
+      },
+      
+      // Propriedade computada que filtra a lista com base na categoria
+      computed: {
+        filteredItems() {
+          if (!this.filterCategory) {
+            return this.items;
+          }
+          return this.items.filter(item => item.category === this.filterCategory);
+        }
+      },
+      
+      methods: {
+        // Método para salvar a lista filtrada em um arquivo com nome aleatório
+        saveFilteredItems() {
+          const filteredData = JSON.stringify(this.filteredItems, null, 2);
+          
+          // Gerar nome aleatório para o arquivo
+          const randomFileName = `filtered-data-${Math.random().toString(36).substring(2, 10)}.json`;
+          
+          // Criar blob com os dados
+          const blob = new Blob([filteredData], { type: 'application/json' });
+          
+          // Criar link para download
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = randomFileName;
+          
+          // Simular clique para download
+          document.body.appendChild(a);
+          a.click();
+          
+          // Limpar após o download
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          
+          console.log(`Arquivo salvo como: ${randomFileName}`);
+          alert(`Lista filtrada salva como: ${randomFileName}`);
+        }
+      }
+    });
+
+    app.mount('#app');
+  </script>
+</body>
+</html>
