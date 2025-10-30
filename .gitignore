@@ -1,17 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing to output - the added files are source code files (.adb) and no build artifacts, dependencies, or temporary files are present in the changes.
