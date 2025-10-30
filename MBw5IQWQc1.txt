@@ -1,0 +1,5 @@
+Conteúdo do elemento manipulado:
+
+Texto alterado pelo script DOM!
+
+Gerado em: 2025-10-30T07:33:09.986Z
