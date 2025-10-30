@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The added files (`listLength.hs` and `randomnWzokd.hs`) are Haskell source code files, which should not be ignored.
+```fsharp
+# F# build artifacts
+*.dll
+*.exe
+*.pdb
+*.opt
+*.obj
+*.o
+
+# F# project directories
+bin/
+obj/
+out/
+
+# Dependencies
+packages/
+.nuget/
+.paket/
+
+# Editor/IDE
+.vs/
+.vshost.exe
+.userprefs
+*.user
+*.userosscache
+*.suo
+*.userosscache
+*.cache
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+```
