@@ -1,9 +1,4 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfvars.json
-.terraform/
-.terraform.lock.hcl
+# SQL query files - assuming these are source files, not build artifacts
+# No ignores needed as these appear to be source files
 ```
