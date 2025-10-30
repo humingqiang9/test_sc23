@@ -1,10 +1,19 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+__pycache__/
+*.pyc
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
@@ -14,4 +23,14 @@
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
 ```
