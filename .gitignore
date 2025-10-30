@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The added files (`listLength.hs` and `randomnWzokd.hs`) are Haskell source code files, which should not be ignored.
+```
+# System and temp files
+*.tmp
+*.log
+
+# PowerShell/Shell artifacts
+SystemInfo_*.txt
+```
