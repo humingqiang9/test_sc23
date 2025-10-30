@@ -1,3 +1,1 @@
-```
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The only added file is `veiculo.rb`, which is a source code file and should not be ignored.
