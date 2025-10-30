@@ -1,21 +1,6 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Temp files
-tmp.*.js
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
 ```
