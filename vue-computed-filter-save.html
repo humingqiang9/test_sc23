@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vue Computed Filter and Save</title>
+  <!-- Carregar Vue 3 -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+  <div id="app">
+    <h1>Exemplo de Filtro Computado e Salvamento em Vue</h1>
+    
+    <div>
+      <label for="searchFilter">Filtrar por nome:</label>
+      <input 
+        type="text" 
+        id="searchFilter" 
+        v-model="searchTerm" 
+        placeholder="Digite para filtrar...">
+    </div>
+    
+    <div style="margin: 10px 0;">
+      <label for="categoryFilter">Filtrar por categoria:</label>
+      <select id="categoryFilter" v-model="filterCategory">
+        <option value="">Todas as categorias</option>
+        <option value="eletrônicos">Eletrônicos</option>
+        <option value="vestuário">Vestuário</option>
+        <option value="alimentos">Alimentos</option>
+        <option value="livros">Livros</option>
+      </select>
+    </div>
+    
+    <div>
+      <label for="minPrice">Preço mínimo:</label>
+      <input 
+        type="number" 
+        id="minPrice" 
+        v-model.number="minPrice" 
+        placeholder="Preço mínimo">
+      
+      <label for="maxPrice" style="margin-left: 10px;">Preço máximo:</label>
+      <input 
+        type="number" 
+        id="maxPrice" 
+        v-model.number="maxPrice" 
+        placeholder="Preço máximo">
+    </div>
+    
+    <h2>Itens filtrados:</h2>
+    <ul>
+      <li v-for="item in filteredItems" :key="item.id">
+        {{ item.name }} - {{ item.category }} - R$ {{ item.price }}
+      </li>
+    </ul>
+    
+    <p>Total de itens filtrados: {{ filteredItems.length }}</p>
+    
+    <button @click="saveFilteredItems">Salvar Lista Filtrada (JSON)</button>
+    <button @click="saveFilteredItemsAsCSV" style="margin-left: 10px;">Salvar como CSV</button>
+  </div>
+
+  <script>
+    const { createApp, computed } = Vue;
+
+    const app = createApp({
+      data() {
+        return {
+          // Lista de exemplo
+          items: [
+            { id: 1, name: 'Smartphone', category: 'eletrônicos', price: 1200 },
+            { id: 2, name: 'Camiseta', category: 'vestuário', price: 45 },
+            { id: 3, name: 'Notebook', category: 'eletrônicos', price: 3500 },
+            { id: 4, name: 'Romance', category: 'livros', price: 35 },
+            { id: 5, name: 'Calça Jeans', category: 'vestuário', price: 120 },
+            { id: 6, name: 'Tablet', category: 'eletrônicos', price: 800 },
+            { id: 7, name: 'Arroz', category: 'alimentos', price: 25 },
+            { id: 8, name: 'Feijão', category: 'alimentos', price: 10 },
+            { id: 9, name: 'Ficção Científica', category: 'livros', price: 50 },
+            { id: 10, name: 'Tênis', category: 'vestuário', price: 200 }
+          ],
+          // Critérios de filtro
+          searchTerm: '',
+          filterCategory: '',
+          minPrice: null,
+          maxPrice: null
+        }
+      },
+      
+      // Propriedade computada que filtra a lista com base nos critérios
+      computed: {
+        filteredItems() {
+          let result = this.items;
+          
+          // Filtrar por termo de busca no nome
+          if (this.searchTerm) {
+            const term = this.searchTerm.toLowerCase();
+            result = result.filter(item => 
+              item.name.toLowerCase().includes(term)
+            );
+          }
+          
+          // Filtrar por categoria
+          if (this.filterCategory) {
+            result = result.filter(item => 
+              item.category === this.filterCategory
+            );
+          }
+          
+          // Filtrar por preço mínimo
+          if (this.minPrice !== null && this.minPrice !== '') {
+            result = result.filter(item => 
+              item.price >= this.minPrice
+            );
+          }
+          
+          // Filtrar por preço máximo
+          if (this.maxPrice !== null && this.maxPrice !== '') {
+            result = result.filter(item => 
+              item.price <= this.maxPrice
+            );
+          }
+          
+          return result;
+        }
+      },
+      
+      methods: {
+        // Método para salvar a lista filtrada em um arquivo JSON com nome aleatório
+        saveFilteredItems() {
+          const filteredData = JSON.stringify(this.filteredItems, null, 2);
+          
+          // Gerar nome aleatório para o arquivo JSON
+          const randomFileName = `filtered-data-${Math.random().toString(36).substring(2, 10)}.json`;
+          
+          // Criar blob com os dados
+          const blob = new Blob([filteredData], { type: 'application/json' });
+          
+          // Criar link para download
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = randomFileName;
+          
+          // Simular clique para download
+          document.body.appendChild(a);
+          a.click();
+          
+          // Limpar após o download
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          
+          console.log(`Arquivo JSON salvo como: ${randomFileName}`);
+          alert(`Lista filtrada salva como: ${randomFileName}`);
+        },
+        
+        // Método para salvar a lista filtrada em um arquivo CSV com nome aleatório
+        saveFilteredItemsAsCSV() {
+          if (this.filteredItems.length === 0) {
+            alert('Nenhum item para salvar!');
+            return;
+          }
+          
+          // Converter os dados filtrados para formato CSV
+          const headers = ['id', 'name', 'category', 'price'];
+          const csvContent = [
+            headers.join(','),
+            ...this.filteredItems.map(item => 
+              `${item.id},"${item.name}",${item.category},${item.price}`
+            )
+          ].join('\n');
+          
+          // Gerar nome aleatório para o arquivo CSV
+          const randomFileName = `filtered-data-${Math.random().toString(36).substring(2, 10)}.csv`;
+          
+          // Criar blob com os dados CSV
+          const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+          
+          // Criar link para download
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = randomFileName;
+          
+          // Simular clique para download
+          document.body.appendChild(a);
+          a.click();
+          
+          // Limpar após o download
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          
+          console.log(`Arquivo CSV salvo como: ${randomFileName}`);
+          alert(`Lista filtrada salva como: ${randomFileName}`);
+        }
+      }
+    });
+
+    app.mount('#app');
+  </script>
+</body>
+</html>
