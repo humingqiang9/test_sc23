@@ -1,1 +1,24 @@
-Nothing to output - the change list contains only a single Ruby source file (.rb) which should not be ignored.
+```
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.cc
+*.thrift.cs
+*.thrift.go
+*.thrift.swift
+*.thrift.d
+*.thrift.lua
+*.thrift.coffee
+*.thrift.rs
+*.thrift.ex
+*.thrift.ts
+gen-*/
+```
