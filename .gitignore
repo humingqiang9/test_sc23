@@ -1,4 +1,4 @@
 ```
-# Kubernetes config files
-k8s-service-config-*.yaml
+# Compiled and build artifacts
+*.m
 ```
