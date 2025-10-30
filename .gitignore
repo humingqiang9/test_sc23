@@ -1,4 +1,6 @@
 ```
-# PowerShell session files
-*.ps1
+# Compiled and build artifacts
+*.o
+*.ali
+hello
 ```
