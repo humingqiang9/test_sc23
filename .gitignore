@@ -1,4 +1,26 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.o
+*.obj
+*.hi
+*.dyn_o
+
+# Dependencies
+.stack-work/
+dist/
+cabal-dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
