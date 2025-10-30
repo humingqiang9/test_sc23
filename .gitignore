@@ -1,26 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.exe
-
-# Dependencies
-*.a
-*.so
-*.dylib
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Build directories (if any)
-build/
-dist/
+# Terraform files
+*.tf
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
 ```
