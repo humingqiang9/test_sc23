@@ -1,36 +1,28 @@
 ```
-# Solidity build artifacts
-*.solc
-
-# Compiled contracts
-build/
-dist/
-out/
-
-# Dependencies
-node_modules/
-lib/
-
-# Logs
+# LaTeX build artifacts
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.dvi
+*.ps
+*.pdf
+*.synctex.gz
 
-# Environment
-.env
-.env.local
-.env.*
+# TeXstudio temporary files
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.synctex.gz(busy)
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Build directory
+build/
 ```
