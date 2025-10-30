@@ -1,9 +1,29 @@
 ```
-# Temporary files
-*.tmp
-*.bak
-tmp.*.bak
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Shell script backup
-backup_script.sh
+# Dependencies
+.zig/
+zig*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
