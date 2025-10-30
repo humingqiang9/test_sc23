@@ -1,4 +1,13 @@
 ```
-# Build system
-Makefile_047708b75c80
+# Temporary files
+*.tmp
+tmp.*
+
+# Shell script backups
+*.sh.swp
+*.sh~
+
+# System files
+.DS_Store
+Thumbs.db
 ```
