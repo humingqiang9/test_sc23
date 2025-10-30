@@ -1,8 +1,29 @@
 ```
-# Configuration and XML files
-*.xml
+# Compiled Erlang files
+*.beam
 
-# Temporary and generated config files
-*config*.xml
-config-*.xml
+# Erlang/OTP generated files
+*.dump
+*.core
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+ebin/
 ```
