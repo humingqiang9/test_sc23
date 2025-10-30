@@ -1,1 +1,56 @@
-Nothing should be ignored based on the provided file changes, as they are all Python source files (.py) which are legitimate code files that should be tracked in version control.
+```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+venv/
+.venv/
+pip-log.txt
+pipenv/
+.Python
+*.so
+
+# Build artifacts
+build/
+dist/
+*.egg
+*.egg-info/
+*.whl
+*.dll
+*.so
+*.dylib
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.nyc_output/
+coverage.xml
+*.gcda
+*.gcno
+
+# System
+.DS_Store
+Thumbs.db
+```
