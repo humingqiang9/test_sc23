@@ -1,4 +1,4 @@
 ```
-# CI/CD
-.github/
+# Configuration files
+config_*.json
 ```
