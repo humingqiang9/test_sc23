@@ -1,4 +1,1 @@
-```
-# PowerShell session files
-*.ps1
-```
+Nothing should be ignored based on the provided file changes. The added files ('Puppet.py', 'iqrth2rq4z.py') are Python source code files which should be tracked in version control.
