@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The added file 'wPzSsiAxTL.py' is a source code file that should not be ignored.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files that might contain sensitive data
+*.ini
+```
