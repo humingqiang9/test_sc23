@@ -1,1 +1,43 @@
-Nothing needs to be ignored based on the provided file changes. The added file 'queue_manager.cr' is a source code file that should be tracked in version control.
+```rust
+# Compiled and build artifacts
+*.rs.bk
+*.rlib
+*.so
+*.dylib
+*.dll
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.out
+
+# Dependencies
+target/
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Rust-specific
+Cargo.lock
+```
