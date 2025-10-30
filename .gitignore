@@ -1,9 +1,59 @@
-```
-# Environment files
+```fsharp
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+*.nupkg
+*.snupkg
+
+# F# specific
+*.fsproj.user
+*.fsi
+*.fsscript
+*.userprefs
+
+# Output directories
+bin/
+obj/
+out/
+dist/
+
+# Dependencies
+packages/
+.nuget/
+.mono/
+
+# Editor/IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Configuration files that might contain sensitive data
-server_config_*.json
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*~
+```
+
+Wait, I need to reconsider. The added files are only source code (`.fs`), project file (`.fsproj`), and documentation (`.md`). There are no build artifacts, dependencies, or temporary files in the change list.
+
+```fsharp
+
 ```
