@@ -1,19 +1,10 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.exe
-
-# Dependencies
-build/
-dist/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
 # Editors
 .vscode/
