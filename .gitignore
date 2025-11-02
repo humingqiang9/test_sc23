@@ -1,8 +1,1 @@
-```
-# Terraform files
-*.tf
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-```
+Nothing should be ignored based on the provided file changes. The added file 'mysql_query_o5n6qqvs.py' is a source code file and should not be ignored.
