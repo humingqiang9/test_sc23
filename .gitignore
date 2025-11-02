@@ -1,6 +1,1 @@
-```
-# Shell script backup/swap files
-*.sh.swp
-*.sh~
-f82d58372b0f96f3.sh
-```
+Nothing should be ignored based on the provided file changes. The added file 'user-profile.component.ts' is a source code file that should be tracked in version control.
