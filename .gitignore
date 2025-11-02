@@ -1,45 +1,30 @@
 ```
-# Database files
-*.db
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Virtual environments
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+node_modules/
 venv/
 .venv/
-env/
-
-# Logs
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+dist/
+build/
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*~
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Environment variables
+# Environment
 .env
 .env.local
-.env.*
-
-# Coverage reports
-.coverage
-htmlcov/
-coverage/
-
-# IDE
+*.env.*
+# Editors
 .vscode/
 .idea/
-
-# Build directories
-build/
-dist/
+Thumbs.db
+.DS_Store
 ```
