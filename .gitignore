@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing to output - the added files are all source code files (.m files) and there are no build artifacts, dependencies, or temporary files that need to be ignored.
