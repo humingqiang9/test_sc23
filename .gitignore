@@ -1,61 +1,40 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-target/
-# Dependencies
-.venv/
-venv/
-node_modules/
-# Logs and temp files
-*.log
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.ilk
+*.idb
+*_i.c
+*_p.c
+*.tlb
+*.tlh
 *.tmp
-*.swp
-# Environment
-.env
-.env.local
-*.env.*
-# Editors
-.vscode/
-.idea/
-# Coverage
-coverage/
-htmlcov/
-.coverage
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-# System files
-.DS_Store
-Thumbs.db
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.vspscc
+*.vssscc
+.builds
+.bsc
+.csproj
+.csproj.user
+.docstates
+.njsproj
+.njsproj.user
+.slncache
+.sln
+.suo
+.vcxproj*
+.vcxproj.user
+.vcxproj.filters
+.vcxproj.user
+*.VC.db
+*.VC.VC.opendb
 ```
