@@ -1,46 +1,22 @@
-```gitignore
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
+```
+# Compiled and build artifacts
 *.o
-*.so
-*.dll
+*.obj
+*.out
 
-# Images (not ignoring since scatter_plot_9982.png is part of changes)
-# PNG files are source/asset files, not build artifacts
+# Dependencies
+vendor/
 
-# Temporary files
-*.tmp
-*.swp
-*~
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-.Pytest_cache/
-.mypy_cache/
 ```
