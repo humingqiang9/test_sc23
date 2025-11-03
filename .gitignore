@@ -1,5 +1,4 @@
-(book.xml is a source/config file, so no ignores needed)
-
-```xml
-
+```
+# Compiled and build artifacts
+*.r
 ```
