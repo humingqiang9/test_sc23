@@ -1,34 +1,17 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.a
-*.so
-*.dll
-*.exe
+# Zig compiler distribution
+zig-*/
 
-# Dependencies
-vendor/
-*.mod
-*.sum
+# Compressed archives
+*.tar.xz
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Data files
+*.dat
 
-# Editors
-.vscode/
-.idea/
+# Documentation and license files in Zig distribution
+zig-linux-x86_64-0.13.0/LICENSE
+zig-linux-x86_64-0.13.0/README.md
+zig-linux-x86_64-0.13.0/doc/
+zig-linux-x86_64-0.13.0/lib/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
