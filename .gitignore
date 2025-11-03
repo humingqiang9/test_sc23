@@ -1,4 +1,42 @@
 ```
-# JSON data files
-*.json
+# Nim build artifacts
+*.nim.cfg
+*.nim.cache
+nimcache/
+nimscriptcache/
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.nimble/
+nimblecache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
+
+# System files
+.DS_Store
+Thumbs.db
 ```
