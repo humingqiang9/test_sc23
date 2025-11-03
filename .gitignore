@@ -1,5 +1,10 @@
 ```
-*.pyc
-__pycache__/
-*.fs
+# JSON data files (if they are generated)
+*.json
+
+# Backup/Temporary files
+*.tmp
+*.bak
+*.swp
+*~
 ```
