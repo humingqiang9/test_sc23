@@ -1,4 +1,4 @@
 ```
-# Temporary files
-.temp_filename
+# Compiled and build artifacts
+*.v
 ```
