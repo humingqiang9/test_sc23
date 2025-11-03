@@ -1,28 +1,23 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.dvi
-*.ps
-*.pdf
-*.synctex.gz
 
-# TeXstudio temporary files
-*.fls
-*.fdb_latexmk
-*.synctex
-*.synctex(busy)
-*.synctex.gz(busy)
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Build directory
-build/
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# XML backup files (based on UUID pattern)
+*.xml
 ```
