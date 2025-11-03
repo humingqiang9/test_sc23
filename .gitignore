@@ -1,1 +1,36 @@
-Nothing to ignore - only source/config files detected.
+```
+# Dependencies
+.dart_tool/
+.packages
+.pub/
+pubspec.lock
+
+# Build artifacts
+build/
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
