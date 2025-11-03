@@ -1,4 +1,15 @@
 ```
-# GraphQL files - preserving source code
-# (No build artifacts or dependencies detected in changes)
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
