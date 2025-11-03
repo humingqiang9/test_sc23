@@ -1,0 +1,5 @@
+Linea 1: Datos de ejemplo
+Linea 2: Mas datos
+Linea 3: Informacion adicional
+Linea 4: Valores numericos: 10 20 30
+Linea 5: Final del archivo
