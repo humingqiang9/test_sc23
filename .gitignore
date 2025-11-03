@@ -1,39 +1,34 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.o
-*.obj
-*.out
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.tsbuildinfo
+dist/
+build/
+*.min.js
+*.bundle.js
 
 # Dependencies
-.julia/
-zig*/
-target/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
 node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Coverage
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
 # System files
 .DS_Store
