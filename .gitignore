@@ -2,13 +2,18 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.smod
+*.ali
+*.so
+*.a
+*.dll
 *.exe
+*.out
 
 # Dependencies
-build/
-dist/
+lib/
+obj/
+*.gpr
+*.adp
 
 # Logs and temp files
 *.log
@@ -18,9 +23,17 @@ dist/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
 ```
