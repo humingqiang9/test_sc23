@@ -1,0 +1,45 @@
+syntax = "proto3";
+
+package grpc.example;
+
+// Serviço de Exemplo
+service ExampleService {
+  // Método para obter informações de um item
+  rpc GetItem(ItemRequest) returns (ItemResponse);
+  
+  // Método para listar itens
+  rpc ListItems(ListItemsRequest) returns (ListItemsResponse);
+  
+  // Método para criar um novo item
+  rpc CreateItem(CreateItemRequest) returns (CreateItemResponse);
+}
+
+// Mensagens de solicitação e resposta
+message ItemRequest {
+  string id = 1;
+}
+
+message ItemResponse {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+message ListItemsRequest {
+  int32 page_size = 1;
+  string page_token = 2;
+}
+
+message ListItemsResponse {
+  repeated ItemResponse items = 1;
+  string next_page_token = 2;
+}
+
+message CreateItemRequest {
+  string name = 1;
+  string description = 2;
+}
+
+message CreateItemResponse {
+  ItemResponse item = 1;
+}
