@@ -1,1 +1,40 @@
-Nothing needs to be added to .gitignore for this change list. The added file '031051edd91c3272.rb' is a Ruby source file which should be tracked in version control, and there are no build artifacts, dependencies, or temporary files to ignore.
+```
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.ts.map
+dist/
+build/
+coverage/
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript/JavaScript specific
+out/
+lib/
+temp/
+```
