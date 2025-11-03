@@ -1,45 +1,104 @@
 ```
-# Zig toolchain
-zig-*/
-
-# Dependencies and build artifacts
-*.o
-*.obj
-*.a
-*.lib
-*.so
-*.dll
-*.dylib
-*.exe
-*.out
-
-# Temporary and log files
+# VBA/Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.vbw
+*.sln
+*.user
+*.userosscache
+*.suo
 *.tmp
 *.log
-*.swp
-*.swo
+*.bak
+*.cache
+*.obj
+*.tlb
+*.dll
+*.exe
+*.msi
+*.msp
+*.msm
+*.tmp
+
+# Excel specific
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.csv
+*.dif
+*.slk
+*.prn
+*.txt
+*.et
+*.ett
+*.fodt
+*.ots
+*.odt
+*.ods
+*.odp
+*.otp
+*.odg
+*.otg
+*.odf
+*.odb
+*.odm
+*.ott
+*.oth
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+~$*
+*.tmp
+*.temp
+*.log
 
 # Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# System files
-.DS_Store
-Thumbs.db
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
 
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Coverage and testing
+# Dependency directories
+node_modules/
+venv/
+.venv/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
 .coverage
 
-# Compression artifacts
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -62,5 +121,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
 ```
