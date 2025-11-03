@@ -1,24 +1,5 @@
-```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+(recipe_12345.rb is a source code file, not a build artifact, dependency, or temp file, so no changes needed to .gitignore)
 
-# Dependencies
-ebin/
-deps/
+```ruby
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
 ```
