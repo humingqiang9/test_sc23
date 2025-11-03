@@ -1,20 +1,4 @@
 ```
 # Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-*.jl.cov
-*.jl.mem
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.julia/config/
+*.pp
 ```
