@@ -1,26 +1,74 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
 venv/
+.venv/
+.conda/
+.venvs/
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+julia-*/
+zig*/
 
 # Logs and temp files
 *.log
 *.tmp
+*.temp
 *.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
+.env~*
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Build directories
+build/
+dist/
+target/
+.out/
+.objs/
+.libs/
+.deps/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
