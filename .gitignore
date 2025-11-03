@@ -1,7 +1,1 @@
-```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-```
+Nothing needs to be added to .gitignore for this change list. The added file `xSnWMVfwoD.jl` is a Julia source code file, which should not be ignored.
