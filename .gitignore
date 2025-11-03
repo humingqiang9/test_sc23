@@ -1,31 +1,9 @@
-```
-# Configuration files
-chef_config_example/config_*.conf
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-.env.local
+```gitignore
+# Image files (if generated/compressed)
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webm
 ```
