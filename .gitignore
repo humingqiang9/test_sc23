@@ -1,4 +1,4 @@
 ```
-# Configuration files
-*.yml
+# VBA specific
+*.vba
 ```
