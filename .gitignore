@@ -15,41 +15,26 @@ target/
 *.out
 
 # Dependencies
-.venv/
-venv/
 node_modules/
-.julia/
-.zig/
-.mypy_cache/
-.pytest_cache/
-.gradle/
-.pip/
-.pipenv/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
-*.bak
-*.~*
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
 Thumbs.db
-.Spotlight-V100
-.Trashes
 
 # Coverage
 coverage/
@@ -79,4 +64,17 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Gradle
+.gradle/
+
+# Build directories
+build/
+dist/
 ```
