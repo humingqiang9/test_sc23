@@ -1,5 +1,20 @@
 ```
-# Zig compiler distribution
-zig-*/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.fsxproj.user
+*.fsproj.binlog
+*.fsi
+*.fsx~
+*.fs~
+# Dependencies
+.paket/
+.packages/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
-zig.tar.xz
