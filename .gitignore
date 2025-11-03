@@ -1,17 +1,18 @@
-```
+```rust
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.out
+*.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
+*.out
+target/
 
 # Dependencies
-.nimble/
-nimcache/
+Cargo.lock
+vendor/
+.cargo/
 
 # Logs and temp files
 *.log
@@ -21,9 +22,20 @@ nimcache/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+**/target/
+Cargo.lock
 ```
