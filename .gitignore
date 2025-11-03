@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
+(postgres_connection_12345.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes, so output nothing)
