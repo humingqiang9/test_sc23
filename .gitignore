@@ -1,5 +1,36 @@
-```
-zig-out/
-*.zig-cache/
-.DS_Store
+```php
+# PHP compiled files
+*.phpc
+*.php~
+
+# Cache directories
+.cache/
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build/dist directories
+dist/
+build/
+target/
+
+# Dependency directories
+vendor/
+node_modules/
+venv/
+.venv/
 ```
