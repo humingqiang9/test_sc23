@@ -1,9 +1,16 @@
 ```
 # Compiled and build artifacts
-*.asm
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
+
+# Dependencies
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -13,4 +20,9 @@
 # Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
