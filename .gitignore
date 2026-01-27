@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The added file 'mysql_query_o5n6qqvs.py' is a source code file and should not be ignored.
+```
+zig-cache/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+zig-out/
+```
