@@ -1,4 +1,1 @@
-```
-# GraphQL schema files are source code - don't ignore them
-# Only ignore common artifacts, but no artifacts present in changes
-```
+Nothing needs to be added to .gitignore since only a source file (`server.js`) was added and there are no build artifacts, dependencies, or temporary files in the changes.
