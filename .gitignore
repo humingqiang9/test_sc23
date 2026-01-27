@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Dart source file (.dart) which should not be ignored.
+(random_page.html is a source file, so no .gitignore content needed)
