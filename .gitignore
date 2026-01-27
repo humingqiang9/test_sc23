@@ -1,17 +1,43 @@
-```
-# Compiled and build artifacts
-*.pl~
+# TypeScript/JavaScript specific
+*.tsbuildinfo
+*.js.map
+*.ts.map
+
+# Dependencies
+node_modules/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
+
+# Environment variables
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
-```
+# Coverage and test reports
+coverage/
+.nyc_output/
+.jest/
+
+# Build outputs
+dist/
+build/
+.out/
+.bundle/
+
+# Compiled JavaScript from TypeScript
+lib/
+es/
+cjs/
+umd/
+
+# Authentication service specific (based on the added file)
+**/auth.service.ts.map
+**/auth.service.js
+**/auth.service.js.map
