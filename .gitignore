@@ -1,8 +1,1 @@
-```gitignore
-# Temporary files
-*.tmp
-tmp.*
-
-# XML files that might be temporary
-tmp.*.xml
-```
+productos_finpyhoz.json
