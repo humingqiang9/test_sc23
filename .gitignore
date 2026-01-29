@@ -1,17 +1,39 @@
-```
-# Dart tooling
-.dart_tool/
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+target/
+
 # Dependencies
-.dart_tool/package_config.json
+Cargo.lock
+vendor/
+.cargo/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Rust-specific
+**/*.rs.bk
 ```
+
+Wait, I need to reconsider. The only file added is `ownership_demo.rs`, which is a source code file. There are no build artifacts, dependency directories, or temporary files in the changes. According to rule #6, if the change list contains ONLY source files and NO build artifacts, dependencies, or temp files, I should output an EMPTY .gitignore.
+
+(empty — output nothing)
