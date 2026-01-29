@@ -1,0 +1,56 @@
+# Makefile for C++ project
+# Generated Makefile with build, test, and clean targets
+
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -O2
+LDFLAGS =
+
+# Directories
+SRCDIR = src
+BUILDDIR = build
+TESTDIR = test
+
+# Target executable
+TARGET = $(BUILDDIR)/program
+
+# Source files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS = $(patsubst $(SRCDIR)/%.cpp,$(BUILDDIR)/%.o,$(SOURCES))
+
+# Test files
+TEST_SOURCES = $(wildcard $(TESTDIR)/*.cpp)
+TEST_OBJECTS = $(patsubst $(TESTDIR)/%.cpp,$(BUILDDIR)/test_%.o,$(TEST_SOURCES))
+
+# Default target
+all: build
+
+# Create build directory
+$(BUILDDIR):
+	mkdir -p $(BUILDDIR)
+
+# Compile source files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp | $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Link main executable
+$(TARGET): $(OBJECTS)
+	$(CXX) $(CXXFLAGS) $(OBJECTS) -o $(TARGET) $(LDFLAGS)
+
+# Build target
+build: $(TARGET)
+
+# Create test executable
+$(BUILDDIR)/test_runner: $(TEST_OBJECTS) $(OBJECTS)
+	$(CXX) $(CXXFLAGS) $(TEST_OBJECTS) $(OBJECTS) -o $(BUILDDIR)/test_runner $(LDFLAGS)
+
+# Test target
+test: $(BUILDDIR)/test_runner
+	@echo "Running tests..."
+	./$(BUILDDIR)/test_runner
+
+# Clean build artifacts
+clean:
+	rm -rf $(BUILDDIR)
+
+# Phony targets
+.PHONY: all build test clean
