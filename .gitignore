@@ -1,4 +1,8 @@
-```
-# Thrift generated files
-gen-*/
-```
+# Configuration
+config_2666.json
+
+Wait, that doesn't make sense - I shouldn't ignore the config file that was added. Let me reconsider.
+
+Since only a config file (.json) was added and no build artifacts, dependencies, or temporary files were included in the changes, the output should be empty.
+
+(config_2666.json is a source/config file, not a build artifact, so it shouldn't be ignored)
