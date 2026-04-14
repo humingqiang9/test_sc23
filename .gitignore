@@ -1,28 +1,27 @@
 ```
-# Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
+# PHP compiled files
+*.php~
 
-# Dependencies
-.nimble/
-nimcache/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS specific
+.DS_Store
+Thumbs.db
 ```
