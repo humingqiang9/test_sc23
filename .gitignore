@@ -1,14 +1,1 @@
-```
-*.aux
-*.log
-*.out
-*.toc
-*.lof
-*.lot
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-```
+Nothing needs to be added to .gitignore since the only change is adding a Python test file (.py), which is source code and should not be ignored.
