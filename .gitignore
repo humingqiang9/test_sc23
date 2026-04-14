@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The added file 'RCcPFX1l.hs' is a source code file (Haskell) and does not fall into any of the categories that should be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no .gitignore rules are needed.
+```
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+```
