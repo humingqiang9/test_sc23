@@ -1,1 +1,1 @@
-Nothing to output - the changes contain only a source file (index.html) which should not be ignored.
+Nothing should be ignored based on the provided file changes. The added file `ButtonComponent_8612.test.js` is a JavaScript test file which is source code and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
