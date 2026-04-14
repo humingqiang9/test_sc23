@@ -1,7 +1,25 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
+# PHP compiled files
+*.php~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
